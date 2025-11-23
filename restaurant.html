@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fictional Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero {
+            background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 50px;
+        }
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">TasteBite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-overlay rounded">
+        <h1 class="display-4 fw-bold">Delicious Meals, Made With Love</h1>
+        <p class="lead">Experience the best dishes in town</p>
+        <a href="#menu" class="btn btn-warning btn-lg">Explore Menu</a>
+    </div>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="container py-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+
+    <div class="row g-4">
+
+        <!-- Menu Item 1 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/Asssets/anna-pelzer-IGfIGP5ONV0-unsplash.jpg" class="card-img-top" alt="Dish">
+                <div class="card-body">
+                    <h5 class="card-title">Grilled Chicken</h5>
+                    <p class="card-text">Tender chicken grilled to perfection with herbs.</p>
+                    <h6 class="fw-bold">$15.99</h6>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" class="card-img-top" alt="Dish">
+                <div class="card-body">
+                    <h5 class="card-title">Italian Pasta</h5>
+                    <p class="card-text">Creamy Alfredo pasta topped with cheese.</p>
+                    <h6 class="fw-bold">$12.49</h6>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="col-md-4">
+            <div class="card">
+                <img src="/Asssets/louis-hansel-phEaeqe555M-unsplash.jpg" class="card-img-top" alt="Dish">
+                <div class="card-body">
+                    <h5 class="card-title">Classic Burger</h5>
+                    <p class="card-text">Juicy beef burger with fresh veggies and sauce.</p>
+                    <h6 class="fw-bold">$10.99</h6>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT US SECTION -->
+<section id="about" class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1520209268518-b04eab0a7785" class="img-fluid rounded" alt="">
+        </div>
+        <div class="col-md-6">
+            <h2>About Us</h2>
+            <p>
+                TasteBite is a world-class restaurant serving premium meals prepared by top chefs.
+                Our mission is to provide unforgettable dining experiences with quality ingredients,
+                exceptional flavor, and outstanding hospitality.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form class="w-75 mx-auto">
+
+        <input type="text" class="form-control mb-3" placeholder="Your Name">
+        <input type="email" class="form-control mb-3" placeholder="Your Email">
+        <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+
+        <button class="btn btn-dark w-100">Submit</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <p class="mb-1">© 2025 TasteBite Restaurant. All Rights Reserved.</p>
+    <div>
+        <i class="bi bi-facebook me-2"></i>
+        <i class="bi bi-instagram me-2"></i>
+        <i class="bi bi-twitter"></i>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
